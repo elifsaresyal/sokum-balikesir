@@ -8,15 +8,7 @@ export default defineConfig(() => {
   return {
     plugins: [
       react(),
-      tailwindcss(), import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-// diğer importlar...
-
-export default defineConfig({
-  plugins: [react()],
-  base: '/sokum-balikesir/',   // ← Bunu ekle (repository adın)
-  // diğer ayarlar...
-})
+      tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
