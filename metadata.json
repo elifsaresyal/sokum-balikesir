@@ -1,0 +1,6 @@
+{
+  "name": "Balıkesir Mirası — Somut Olmayan Kültürel Miras Arşivi",
+  "description": "Balıkesir'in yaşayan geleneklerini, el sanatlarını ve yöresel yemek tariflerini tanıtan dijital kültür ve gastronomi arşivi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
